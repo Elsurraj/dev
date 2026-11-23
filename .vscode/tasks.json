@@ -1,0 +1,33 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Inspect Git and deployment state",
+			"type": "shell",
+			"command": "git status --short; git branch --show-current; git remote -v; git diff --stat; git diff --cached --stat",
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Locate Git and node tools",
+			"type": "shell",
+			"command": "where.exe git; where.exe node; where.exe npm; Test-Path 'C:\\Program Files\\Git\\cmd\\git.exe'; Test-Path 'C:\\Program Files (x86)\\Git\\cmd\\git.exe'; Get-ChildItem -Force | Select-Object Name,Mode",
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Inspect repository changes",
+			"type": "shell",
+			"command": "& 'C:\\Program Files\\Git\\cmd\\git.exe' status --short; & 'C:\\Program Files\\Git\\cmd\\git.exe' branch --show-current; & 'C:\\Program Files\\Git\\cmd\\git.exe' remote -v; & 'C:\\Program Files\\Git\\cmd\\git.exe' diff --stat; & 'C:\\Program Files\\Git\\cmd\\git.exe' diff --cached --stat",
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Git review state",
+			"type": "shell",
+			"command": "& 'C:\\Program Files\\Git\\cmd\\git.exe' status --short; & 'C:\\Program Files\\Git\\cmd\\git.exe' branch --show-current; & 'C:\\Program Files\\Git\\cmd\\git.exe' remote -v; & 'C:\\Program Files\\Git\\cmd\\git.exe' diff --stat; & 'C:\\Program Files\\Git\\cmd\\git.exe' diff --cached --stat",
+			"isBackground": false,
+			"problemMatcher": []
+		}
+	]
+}
