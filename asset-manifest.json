@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/dev/static/css/main.5e3bf4c8.css",
-    "main.js": "/dev/static/js/main.7f386568.js",
+    "main.css": "/dev/static/css/main.5aab95d5.css",
+    "main.js": "/dev/static/js/main.e29a90d2.js",
     "static/media/AmsajMotor.PNG": "/dev/static/media/AmsajMotor.f0f24610f0f8efc7c096.PNG",
     "static/media/remixicon.svg?t=1590207869815": "/dev/static/media/remixicon.9cedd2150922ead84869.svg",
     "static/media/hamzurry.PNG": "/dev/static/media/hamzurry.8e07b021b5f39afacffb.PNG",
@@ -27,11 +27,11 @@
     "static/media/clock.PNG": "/dev/static/media/clock.f91fbfeef0090577a802.PNG",
     "static/media/board.PNG": "/dev/static/media/board.0233f7e02206e726b27e.PNG",
     "index.html": "/dev/index.html",
-    "main.5e3bf4c8.css.map": "/dev/static/css/main.5e3bf4c8.css.map",
-    "main.7f386568.js.map": "/dev/static/js/main.7f386568.js.map"
+    "main.5aab95d5.css.map": "/dev/static/css/main.5aab95d5.css.map",
+    "main.e29a90d2.js.map": "/dev/static/js/main.e29a90d2.js.map"
   },
   "entrypoints": [
-    "static/css/main.5e3bf4c8.css",
-    "static/js/main.7f386568.js"
+    "static/css/main.5aab95d5.css",
+    "static/js/main.e29a90d2.js"
   ]
 }
