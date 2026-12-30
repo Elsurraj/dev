@@ -1,26 +1,8 @@
-import React,{useRef, useEffect} from 'react'
+import React, { useRef } from 'react'
 import ThemeToggle from '../ThemeToggle/ThemeToggle'
 
 const Header = () => {
-  const headerRef = useRef(null)
   const menuRef = useRef(null)
-
-  const stickyHeaderFunc = () =>{
-    window.addEventListener('scroll', () =>{
-      if(document.body.scrollTop > 80 || document.documentElement.scrollTop > 80){
-        headerRef.current.classList.add('sticky__header')
-      }
-      else{
-        headerRef.current.classList.remove('sticky__header')
-      }
-    })
-  }
-
-  useEffect( () =>{
-      stickyHeaderFunc()
-      return window.removeEventListener('scroll', stickyHeaderFunc)
-  },
-  [])
 
   const handleClick = e =>{
     e.preventDefault();
@@ -44,8 +26,7 @@ const Header = () => {
 
     return (
         <header
-              ref={headerRef }
-              className='w-full h-[80px] leading-[80px] flex items-center bg-white dark:bg-gray-900 transition-colors duration-300'>
+              className='sticky__header w-full h-[80px] leading-[80px] flex items-center bg-white dark:bg-gray-900 transition-colors duration-300'>
            <div className='container' >
             <div className='flex items-center justify-between'>
              { /*======= logo =========  */ }
@@ -71,23 +52,28 @@ const Header = () => {
                         className='text-smallTextColor dark:text-gray-300 font-[600] hover:text-primaryColor dark:hover:text-blue-400 transition-colors duration-200'
                         href='#services'
                         >
-                       
+                        Services
                         </a>
                       </li>
                       <li>
                         <a
                          onClick={handleClick}
-                         className='text-smallTextColor dark:text-gray-300 font-[600] hover:text-primaryColor dark:hover:text-blue-400 transition-colors duration-200' href='#portfolio'></a>
+                         className='text-smallTextColor dark:text-gray-300 font-[600] hover:text-primaryColor dark:hover:text-blue-400 transition-colors duration-200' href='#skills'>Skills</a>
                       </li>
                       <li>
                         <a
                         onClick={handleClick}
-                        className='text-smallTextColor dark:text-gray-300 font-[600] hover:text-primaryColor dark:hover:text-blue-400 transition-colors duration-200' href='#about'></a> 
+                        className='text-smallTextColor dark:text-gray-300 font-[600] hover:text-primaryColor dark:hover:text-blue-400 transition-colors duration-200' href='#portfolio'>Portfolio</a>
+                      </li>
+                      <li>
+                        <a
+                        onClick={handleClick}
+                        className='text-smallTextColor dark:text-gray-300 font-[600] hover:text-primaryColor dark:hover:text-blue-400 transition-colors duration-200' href='#about'>About</a>
                       </li>
                       <li>
                         <a
                          onClick={handleClick}
-                         className='text-smallTextColor dark:text-gray-300 font-[600] hover:text-primaryColor dark:hover:text-blue-400 transition-colors duration-200' href='#contact'></a>
+                         className='text-smallTextColor dark:text-gray-300 font-[600] hover:text-primaryColor dark:hover:text-blue-400 transition-colors duration-200' href='#contact'>Contact</a>
                       </li>
                    </ul>
                  </div>
@@ -114,6 +100,11 @@ const Header = () => {
                           >
                           Services
                           </a>
+                        </li>
+                        <li>
+                          <a
+                           onClick={(e) => {handleClick(e); toggleMenu()}}
+                           className='text-smallTextColor dark:text-gray-300 font-[600] hover:text-primaryColor dark:hover:text-blue-400 transition-colors duration-200' href='#skills'>Skills</a>
                         </li>
                         <li>
                           <a

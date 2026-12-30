@@ -3,6 +3,7 @@ import AmsajAcademy from "../../assests/images/AmsajAcademy.PNG";
 import AmsajMotor from "../../assests/images/AmsajMotor.PNG";
 import AmsajStore from "../../assests/images/AmsajStore.PNG";
 import AmsajTour from "../../assests/images/AmsajTour.PNG";
+import AmsajTech from "../images/Amsaj Tech.jpg";
 import Baldo from "../../assests/images/baldoShoe.PNG";
 import Bg from "../../assests/images/bgG.PNG";
 import Clock from "../../assests/images/clock.PNG";
@@ -28,7 +29,7 @@ const Data = [
         category: "UI"
     },
     {
-        id: "02",
+        id: "06",
         title: "AmsajStore",
         desc: "Your one-stop destination for all your online shopping needs. Explore a vast selection of products across various categories, from electronics to fashion. With secure transactions, fast shipping, and excellent customer service, we make online shopping a breeze.",
         image: AmsajStore,
@@ -38,6 +39,15 @@ const Data = [
         URL: "https://elsurraj.github.io/Amsaj_Store/"
     },
     {
+        id: "02",
+        title: "AmsajTech (Official Website of AmsajTech)",
+        desc: "Pioneering Breakthroughs in Software & AI Founded with a vision t``o redefine technical resilience, AmsajTech is a full-spectrum digital engineering powerhouse. We bridge the frontier between speculative research and battle-tested production environments.",
+        image: AmsajTech,
+        tech: "Html, CSS, JS, Tailwind css, Node.js",
+        category: "webDesign",
+        URL: "https://elsurraj.github.io/Amsaj_Tech/"
+    },
+    {
         id: "03",
         title: "Web Based TimeTable System",
         desc: "TimeTablePro: Simplifying scheduling for schools, businesses, and organizations. Our intuitive web-based platform enables effortless creation and management of timetables, ensuring efficient allocation of resources and smooth coordination of activities. Say goodbye to scheduling hassles and hello to streamlined productivity with TimeTablePro.",
@@ -45,7 +55,7 @@ const Data = [
         tech: "React, Express, Node.js",
         category: "webDesign",
         category: "UI",
-        URL: "https://elsurraj.github.io/CS_WB_TimeTable-APP/#/home"
+        URL: "https://elsurraj.github.io/CS_WB_TimeTable-App/#/home"
     },
     {
         id: "04",
@@ -68,22 +78,22 @@ const Data = [
         URL: "https://elsurraj.github.io/Class_Connect"
     },
     {
-        id: "06",
+        id: "08",
         title: "Hamzurry Innovation Hub",
         desc: "Hamzury Innovation Hub is a space where entrepreneurs, creators, and tech enthusiasts collaborate to transform ideas into impactful solutions. We provide an environment that inspires growth, creativity, and sustainable innovation.",
         image: Hamzurry,
         tech: "Html, CSS, JS",
         category: "webDesign",
-        URl: "https://elsurraj.github.io/Hamzurry_Innovation_Hub/"
+        URL: "https://elsurraj.github.io/Hamzurry_Innovation_Hub/"
     },
     {
-        id: "07",
+        id: "10",
         title: "Secure Sync IT Solution",
         desc: "Secures Sync IT Solutions Enterprises Ltd is based in Jos, Plateau State, Nigeria. We are dedicated to providing cutting-edge IT security, cyber security, data protection, software development, and cloud solutions. Our team combines innovation, reliability, and trust to secure your digital future",
         image: SecureSync,
         tech: "Html, CSS, JS",
         category: "webDesign",
-        URl: "https://elsurraj.github.io/Secure/"
+        URL: "https://elsurraj.github.io/Secure/"
     },
     {
         id: "08",
@@ -104,7 +114,7 @@ const Data = [
         URl: "#"
     },
     {
-        id: "10",
+        id: "13",
         title: "AmsajAcademy",
         desc: "Empowering learners worldwide, This platform offers a diverse range of courses taught by expert instructors. With interactive lessons, quizzes, and progress tracking, students can master new skills at their own pace, anytime, anywhere. Join our community and unlock your full potential today!",
         image: AmsajAcademy,
@@ -133,13 +143,13 @@ const Data = [
         URL: "https://elsurraj.github.io/Amsaj_Tour/"
     },
     {
-        id: "13",
+        id: "15",
         title: "Market Calculator",
         desc: "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magnaLorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt",
         image: Cal,
         tech: "Html, CSS, JS",
         category: "webDesign",
-        URl: "https://elsurraj.github.io/Calculator"
+        URL: "https://elsurraj.github.io/Calculator"
     },
     {
         id: "14",
@@ -152,13 +162,13 @@ const Data = [
     },
 
     {
-        id: "15",
+        id: "17",
         title: "ColorCraft",
         desc: "Discover the perfect background color for your projects with ColorCraft, an intuitive online color generator. Easily create and customize colors, gradients, and patterns to suit your design needs. With real-time previews and simple controls, ColorCraft is the go-to tool for designers seeking to enhance their visual aesthetics effortlessly.",
         image: Bg,
         tech: "Html, CSS, JS",
         category: "webDesign",
-        URl: "https://elsurraj.github.io/BG-generator/"
+        URL: "https://elsurraj.github.io/BG-generator/"
     },
 
     {
@@ -168,10 +178,10 @@ const Data = [
         image: Board,
         tech: "Html, CSS, JS",
         category: "webDesign",
-        URl: "https://elsurraj.github.io/Tic_Board/"
+        URL: "https://elsurraj.github.io/Tic_Board/"
     },
     {
-        id: "17",
+        id: "18",
         title: "Baldo Shoe",
         desc: "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magnaLorem ipsum dolor sit amet",
         image: Baldo,

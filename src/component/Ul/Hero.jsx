@@ -29,10 +29,11 @@ const Hero = () => {
                             data-aos-duration="1800"
                             data-aos-delay="200"
                             className="flex items-center gap-6 mt-7">
-                            <a href="/cv.pdf" download="Suraj_Abubakhar_CV.pdf">
-                                <button className="bg-primaryColor dark:bg-blue-600 text-white font-[500] flex items-center gap-2 hover:bg-smallTextColor dark:hover:bg-blue-700 transition-colors duration-300 py-2 px-4 rounded-[8px]">
-                                    <i className="ri-file-download-line"></i> Hire me
-                                </button>
+                            <a
+                                href={`${process.env.PUBLIC_URL}/cv.pdf`}
+                                download="Suraj_Abubakhar_CV.pdf"
+                                className="bg-primaryColor dark:bg-blue-600 text-white font-[500] flex items-center gap-2 hover:bg-smallTextColor dark:hover:bg-blue-700 transition-colors duration-300 py-2 px-4 rounded-[8px]">
+                                <i className="ri-file-download-line"></i> Download CV
                             </a>
                             <a
                                 href="#portfolio"
