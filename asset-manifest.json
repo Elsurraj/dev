@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/dev/static/css/main.5aab95d5.css",
-    "main.js": "/dev/static/js/main.e29a90d2.js",
+    "main.css": "/dev/static/css/main.05c9e900.css",
+    "main.js": "/dev/static/js/main.6437b4b9.js",
     "static/media/AmsajMotor.PNG": "/dev/static/media/AmsajMotor.f0f24610f0f8efc7c096.PNG",
     "static/media/remixicon.svg?t=1590207869815": "/dev/static/media/remixicon.9cedd2150922ead84869.svg",
     "static/media/hamzurry.PNG": "/dev/static/media/hamzurry.8e07b021b5f39afacffb.PNG",
@@ -21,17 +21,18 @@
     "static/media/remixicon.woff2?t=1590207869815": "/dev/static/media/remixicon.90668f6f9b3c2c18a090.woff2",
     "static/media/TimeTable.PNG": "/dev/static/media/TimeTable.b61208f84ad315879e15.PNG",
     "static/media/baldoShoe.PNG": "/dev/static/media/baldoShoe.2f0fefd5ded14c125289.PNG",
+    "static/media/Amsaj Tech.jpg": "/dev/static/media/Amsaj Tech.de815aea8fa6be372f8d.jpg",
     "static/media/Hr.jpg": "/dev/static/media/Hr.528706fe2b7d5c711fd4.jpg",
     "static/media/frontend.png": "/dev/static/media/frontend.f3fa8ba8d3c413b7f068.png",
     "static/media/cal.PNG": "/dev/static/media/cal.fae6d3e08f67362100a6.PNG",
     "static/media/clock.PNG": "/dev/static/media/clock.f91fbfeef0090577a802.PNG",
     "static/media/board.PNG": "/dev/static/media/board.0233f7e02206e726b27e.PNG",
     "index.html": "/dev/index.html",
-    "main.5aab95d5.css.map": "/dev/static/css/main.5aab95d5.css.map",
-    "main.e29a90d2.js.map": "/dev/static/js/main.e29a90d2.js.map"
+    "main.05c9e900.css.map": "/dev/static/css/main.05c9e900.css.map",
+    "main.6437b4b9.js.map": "/dev/static/js/main.6437b4b9.js.map"
   },
   "entrypoints": [
-    "static/css/main.5aab95d5.css",
-    "static/js/main.e29a90d2.js"
+    "static/css/main.05c9e900.css",
+    "static/js/main.6437b4b9.js"
   ]
 }
